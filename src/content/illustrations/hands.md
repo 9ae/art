@@ -5,7 +5,7 @@ images:
   - src: ../../assets/images/hands_1.png
     alt: Two hands, one warm-toned and one cool-toned, reaching to clasp each other
   - src: ../../assets/images/hands_2.png
-    alt: Hands holdind a ghost
+    alt: Hands holding a ghost
   - src: ../../assets/images/hands_3.png
     alt: Hands series, third drawing
   - src: ../../assets/images/hands_4.png
